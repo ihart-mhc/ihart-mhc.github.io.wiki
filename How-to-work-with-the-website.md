@@ -6,8 +6,12 @@ After making changes, make sure to spot check the live website for any problems.
 
 # Adding things
 ## Adding pages
+Creating a page is as simple as creating a file. The file can be named anything except index; accepted file types include HTML (.html) and Markdown (.md). If the file is supposed to show up on the website, it needs to have the two sets of `---` as the first few lines of the page.
 
 ## Adding sections
+Create a folder in the top level of the repository. The name of the folder will show up in the url. Place a file named `index.md` inside the directory. If the folder/section is named foo, that page will show up when someone navigates to ihart-mhc.github.io/foo. For adding other pages to the new section, follow the instructions above about adding pages.
+
+If you want the section to show up in the navigation bar at the top of the website, edit _includes/header.html and add the link under the div with id="ihart-navbar". It should be of the form `<li><a href="/FOO">FOO BAR</a></li>`, with "/FOO" as the link to the page, and FOO BAR as the text to appear in the navbar. 
 
 # Removing pages
 Removing a page is pretty easy: delete the page's file. Make sure that it's the right file before you delete it. 
