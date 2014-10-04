@@ -6,10 +6,12 @@ After making changes, make sure to spot check the live website for any problems.
 
 # Adding things
 ## Adding pages
-Creating a page is as simple as creating a file. The file can be named anything except index; accepted file types include HTML (.html) and Markdown (.md). If the file is supposed to show up on the website, it needs to have the two sets of `---` as the first few lines of the page.
+Creating a page is as simple as creating a file. The file can be named anything except index; accepted file types include HTML (.html) and Markdown (.md). If the file is supposed to show up on the website, it needs to have the two sets of `---` as the first few lines of the page. The file should be placed inside the folder corresponding to the appropriate section for the page (ie, if it's a page on how to use an application, put it under the documentation folder). 
+
+If the page isn't an index page, it will show up at ihart-mhc.github.io/foo/bar.html, where foo is the name of the section, and the page was named `bar.md` or `bar.html`. Check that the page appears where you think it should, and then link to it somewhere appropriate.
 
 ## Adding sections
-Create a folder in the top level of the repository. The name of the folder will show up in the url. Place a file named `index.md` inside the directory. If the folder/section is named foo, that page will show up when someone navigates to ihart-mhc.github.io/foo. For adding other pages to the new section, follow the instructions above about adding pages.
+Create a folder in the top level of the repository. The name of the folder will show up in the url. Place a file named `index.md` (or, if you prefer, `index.html`) inside the directory. If the folder/section is named foo, that page will show up when someone navigates to ihart-mhc.github.io/foo. For adding other pages to the new section, follow the instructions above about adding pages.
 
 If you want the section to show up in the navigation bar at the top of the website, edit _includes/header.html and add the link under the div with id="ihart-navbar". It should be of the form `<li><a href="/FOO">FOO BAR</a></li>`, with "/FOO" as the link to the page, and FOO BAR as the text to appear in the navbar. 
 
