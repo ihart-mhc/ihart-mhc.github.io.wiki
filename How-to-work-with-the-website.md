@@ -2,7 +2,7 @@
 
 Setup: `gem install jekyll bundler` to install dependencies.
 
-Run the site: `bundle exec jekyll serve`, and the site will be available at [localhost:4000](http://localhost:4000). Add the `--watch` option to automatically regenerate the site when you change a file.
+Run the site locally: `bundle exec jekyll serve`, and the site will be available at [localhost:4000](http://localhost:4000). Add the `--watch` option to automatically regenerate the site when you change a file.
 
 (If this doesn't work, check [this page](http://jekyllrb.com/docs/quickstart/) for anything that might have changed.)
 
